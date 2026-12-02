@@ -1,0 +1,9 @@
+CREATE DATABASE NeoNeo_Tsuki;
+
+USE NeoNeo_Tsuki;
+
+CREATE TABLE tasks (
+	id INT UNIQUE AUTO_INCREMENT PRIMARY KEY,
+    task_desc VARCHAR (255) NOT NULL,
+	situation BIT(1) NOT NULL
+    );
